@@ -3,7 +3,7 @@
 * access to website GIT repository where One.NET installation and all of the custom code reside (e.g. https://github.com/yourhandle/onenetproject)
 * access to SQL server database backup files. (typically that means at least two files: one for main One.NET database and another one for all of the custom tables)
 * if applicable: SSL certificate public and private key (typically catastrophic failure will require reissue of the SSL certificate from the original issuer)
-* properly configured IIS server and SQL server according to One.NET hardware and software requirements
+* properly configured IIS server and SQL server according to One.NET [hardware and software requirements](Hardware-and-software-requirements)
 
 # Procedure
 

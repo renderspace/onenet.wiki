@@ -20,7 +20,7 @@
 ## Adding SQL roles 
 [[images/sql-add-roles.jpg]]
 ## Editing config transform
-[[editing-config-transform.jpg]]
+[[images/editing-config-transform.jpg]]
 ## Adding IIS website
 [[images/adding-iis-website.jpg]]
 [[ images/adding-iis-website-2.jpg]]
